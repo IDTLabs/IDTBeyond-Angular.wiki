@@ -34,6 +34,6 @@ Enter the phone number to topup. For the sake of this demonstration application,
 
 After you have completed the steps to create a valid topup, you can review your selection in a **Transaction Review**:
 
-- Reset: Terminates the entire transaction.
-- Cancel: Backs out of the submission, and allows to change the details of the transaction.
-- Submit Topup: Completes the transaction.
+- **Reset**: Terminates the entire transaction.
+- **Cancel**: Backs out of the submission, and allows to change the details of the transaction.
+- **Submit Topup**: Completes the transaction.
