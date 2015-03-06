@@ -1,9 +1,12 @@
+> In order for you to use this sample application, you first need to create an account in our [IDT Beyond Portal](https://portal.idtbeyond.com) and accept the terms of service. Once you verify your email address, and then log in, you will see a Sandbox application already created for you.
+
 #Home
 
-In order for you to use this sample application, you first need to create an account in our [IDT Beyond Portal](https://portal.idtbeyond.com) and accept the terms of service. Once you verify your email address, and then log in, you will see a Sandbox application already created for you.
+When you first start the application, you will be presented with an example screen notifying you to `Please setup your application details`. Clicking on that link will bring you to the [settings](https://github.com/IDTLabs/IDTBeyond-Angular/wiki/Settings) page.
 
+If you have already set your credentials, you will see the example application, ready to accept IATU transactions. This will remain available to you, even if the browser is closed, until you [Reset](https://github.com/IDTLabs/IDTBeyond-Angular/wiki/Settings#reset) your application. 
 
-=====
+##Fields:
 
 ###Country
 
@@ -28,5 +31,4 @@ Enter the phone number to topup. For the sake of this demonstration application,
 > If you would like to use a great local library for this function, try [Google's](https://github.com/googlei18n/libphonenumber).
 
 ###Prepare Topup
-
 
