@@ -1,6 +1,6 @@
 > In order for you to use this sample application, you first need to create an account in our [IDT Beyond Portal](https://portal.idtbeyond.com) and accept the terms of service. Once you verify your email address, and then log in, you will see a Sandbox application already created for you.
 
-#Settings
+**NOTE:** You will need to restrict access to the settings page in your production application, since this contains your `APP-ID` and `APP-KEY`. Only application admins should have access to this information.
 
 ### Required details
 
