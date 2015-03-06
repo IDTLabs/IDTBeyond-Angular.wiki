@@ -2,6 +2,8 @@
 
 **NOTE:** You will need to restrict access to the settings page in your production application, since this contains your `APP-ID` and `APP-KEY`. Only application admins should have access to this information.
 
+=====
+
 ### Required details
 
 * **APP-ID**: Each application that you create has an APP-ID associated with it.
